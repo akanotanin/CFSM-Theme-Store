@@ -16,7 +16,7 @@
       "url": "https://github.com/Tokinx/cf-server-monitor-theme-emerald",
       "branch": "build",
       "author": "Tokinx",
-      "stars": 34
+      "stars": 36
     },
     {
       "id": "pulse",
@@ -428,7 +428,8 @@
       },
       "url": "https://github.com/ShumTin/CFSM-Theme-Terminator",
       "branch": "dist",
-      "author": "ShumTin"
+      "author": "ShumTin",
+      "stars": 4
     }
   ]
 }
