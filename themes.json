@@ -448,6 +448,24 @@
       "url": "https://github.com/yundabei/cf-server-monitor-theme-animal-island",
       "branch": "dist",
       "author": "yundabei"
+    },
+    {
+      "id": "jikasei",
+      "title": "JIKASEI",
+      "cover": "https://raw.githubusercontent.com/akanotanin/cfsm-theme-jikasei/main/preview-cover.png",
+      "tags": [
+        "JIKASEI",
+        "Minimal",
+        "Globe",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "极简克制风格的 CF-Server-Monitor 主题。六种卡片形态、可拖拽旋转的节点地球、概览卡片（含月度预算与剩余价值）、节点详情的资源/延迟图表与三网延迟丢包；WebSocket 实时更新，支持搜索、明暗外观跟随站点设置，登录站长可在顶栏齿轮弹窗中调整主题设置。",
+        "en": "A minimal CF-Server-Monitor theme with six card styles, a draggable node globe, overview cards (monthly budget and remaining value), per-node resource and latency history charts, and per-carrier latency and packet loss. Realtime WebSocket updates, search, site-aware light/dark appearance, and admin theme settings from a gear dialog in the header."
+      },
+      "url": "https://github.com/akanotanin/cfsm-theme-jikasei",
+      "branch": "build",
+      "author": "akanotanin"
     }
   ]
 }
