@@ -430,6 +430,24 @@
       "branch": "dist",
       "author": "ShumTin",
       "stars": 4
+    },
+    {
+      "id": "animal-island",
+      "title": "Animal Island · 动森小岛",
+      "cover": "https://raw.githubusercontent.com/yundabei/cf-server-monitor-theme-animal-island/main/docs/dashboard.png",
+      "tags": [
+        "Animal Island",
+        "Vue 3",
+        "Mobile",
+        "Dark Mode"
+      ],
+      "description": {
+        "zh-CN": "动森海岛风格的 CF-Server-Monitor 监控主题，基于 Animal Island UI 打造，支持实时吞吐与累计流量、柔和曲线联动预览、负载分级进度条、计费倒计时与剩余价值提示、明暗/跟随系统切换及简/繁/英/日四语。",
+        "en": "An Animal Crossing-inspired CF-Server-Monitor theme built with Animal Island UI, featuring smooth linked charts, load-colored gauges, billing countdown & remaining value tooltips, light/dark/system modes, and 4 languages."
+      },
+      "url": "https://github.com/yundabei/cf-server-monitor-theme-animal-island",
+      "branch": "dist",
+      "author": "yundabei"
     }
   ]
 }
