@@ -52,7 +52,7 @@
       "url": "https://github.com/volcano-1025/CFSM-Theme-LuminaPlus",
       "branch": "dist",
       "author": "volcano-1025",
-      "stars": 44
+      "stars": 45
     },
     {
       "id": "horizon",
@@ -163,7 +163,7 @@
       "url": "https://github.com/WAOR/CFSM-SAO",
       "branch": "dist",
       "author": "WAOR",
-      "stars": 19
+      "stars": 20
     },
     {
       "id": "anotherluminaplus",
@@ -182,7 +182,7 @@
       "url": "https://github.com/Vegas7/CFSM-Theme-AnotherLuminaPlus",
       "branch": "dist",
       "author": "Vegas7",
-      "stars": 9
+      "stars": 11
     },
     {
       "id": "hahaha",
@@ -354,7 +354,7 @@
       "url": "https://github.com/sanqixy-sudo/cf-server-monitor-theme-timefall",
       "branch": "dist",
       "author": "sanqixy-sudo",
-      "stars": 4
+      "stars": 5
     },
     {
       "id": "padoru-nero-christmas",
@@ -429,7 +429,7 @@
       "url": "https://github.com/ShumTin/CFSM-Theme-Terminator",
       "branch": "dist",
       "author": "ShumTin",
-      "stars": 4
+      "stars": 5
     },
     {
       "id": "animal-island",
@@ -447,7 +447,8 @@
       },
       "url": "https://github.com/yundabei/cf-server-monitor-theme-animal-island",
       "branch": "dist",
-      "author": "yundabei"
+      "author": "yundabei",
+      "stars": 9
     },
     {
       "id": "jikasei",
@@ -465,7 +466,8 @@
       },
       "url": "https://github.com/akanotanin/cfsm-theme-jikasei",
       "branch": "build",
-      "author": "akanotanin"
+      "author": "akanotanin",
+      "stars": 0
     },
     {
       "id": "sonic-magnum",
@@ -482,7 +484,8 @@
       },
       "url": "https://github.com/allonmymind/cfsm-theme-sonic-magnum",
       "branch": "dist",
-      "author": "allonmymind"
+      "author": "allonmymind",
+      "stars": 0
     }
   ]
 }
