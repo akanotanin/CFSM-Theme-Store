@@ -466,6 +466,23 @@
       "url": "https://github.com/akanotanin/cfsm-theme-jikasei",
       "branch": "build",
       "author": "akanotanin"
+    },
+    {
+      "id": "sonic-magnum",
+      "title": "Sonic & Magnum 四驱兄弟",
+      "cover": "https://raw.githubusercontent.com/allonmymind/cfsm-theme-sonic-magnum/main/docs/cover.png",
+      "tags": [
+        "Anime",
+        "Glassmorphism",
+        "四驱兄弟"
+      ],
+      "description": {
+        "zh-CN": "四驱兄弟壁纸全屏背景 + 玻璃拟态深色卡片主题，背景与卡片不透明度可在主题设置中调整。",
+        "en": "Mini 4WD brothers wallpaper with glassmorphism dark cards; background and card opacity are configurable in theme settings."
+      },
+      "url": "https://github.com/allonmymind/cfsm-theme-sonic-magnum",
+      "branch": "dist",
+      "author": "allonmymind"
     }
   ]
 }
