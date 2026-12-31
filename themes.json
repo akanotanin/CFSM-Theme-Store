@@ -470,6 +470,43 @@
       "stars": 1
     },
     {
+      "id": "rakugaki",
+      "title": "RAKUGAKI",
+      "cover": "https://raw.githubusercontent.com/akanotanin/cfsm-theme-rakugaki/main/preview-cover.png",
+      "tags": [
+        "RAKUGAKI",
+        "Paper",
+        "Hand-drawn",
+        "Globe",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "手绘纸感风格的 CF-Server-Monitor 主题。六种卡片形态（经典 / 简约 / 延迟 / 详细 / 宽卡 / 紧凑）、可拖拽旋转的节点地球与洲/地区筛选、概览卡片（月度预算与剩余价值）、分组标签与搜索；节点详情含资源 / 延迟图表、本月流量、计费与到期；WebSocket 实时更新，明暗跟随站点外观，登录站长可在顶栏齿轮弹窗调整 5 项主题设置。",
+        "en": "A hand-drawn paper-style CF-Server-Monitor theme with six card styles, a draggable node globe with continent and region filters, overview cards (monthly budget and remaining value), group tabs and search, per-node resource/latency charts, monthly traffic, billing and expiry, realtime WebSocket updates, site-aware light/dark appearance, and five admin theme settings in a header gear dialog."
+      },
+      "url": "https://github.com/akanotanin/cfsm-theme-rakugaki",
+      "branch": "build",
+      "author": "akanotanin"
+    },
+    {
+      "id": "kanso",
+      "title": "kanso",
+      "cover": "https://raw.githubusercontent.com/akanotanin/cfsm-theme-kanso/main/preview-cover.png",
+      "tags": [
+        "kanso",
+        "Minimal",
+        "Charts",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "简约清爽的 CF-Server-Monitor 主题。一台一张 336px 卡片（旗帜、CPU / 内存 / 硬盘、上下行速率、流量周期与用量、价格与剩余天数），离线 / 等待上报状态胶囊与虚点基轨；节点详情九格读数与七张走势图（资源六张 + 可缩放平移的多线路延迟图）；WebSocket 实时更新，无主题设置项，明暗跟随站点外观（访客可覆盖）。",
+        "en": "A clean minimal CF-Server-Monitor theme: one 336px card per node (flag, CPU / memory / disk, upload & download rates, traffic usage, price and remaining days), offline/waiting status pills and dotted empty tracks; a nine-cell node detail with seven charts (six resource charts plus a zoomable, pannable multi-line latency chart); realtime WebSocket updates, zero theme settings, and site-aware light/dark appearance with a visitor override."
+      },
+      "url": "https://github.com/akanotanin/cfsm-theme-kanso",
+      "branch": "build",
+      "author": "akanotanin"
+    },
+    {
       "id": "sonic-magnum",
       "title": "Sonic & Magnum 四驱兄弟",
       "cover": "https://raw.githubusercontent.com/allonmymind/cfsm-theme-sonic-magnum/main/docs/cover.png",
