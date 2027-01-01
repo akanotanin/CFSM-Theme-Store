@@ -279,7 +279,7 @@
       "url": "https://github.com/howbit/stardew-monitor",
       "branch": "dist",
       "author": "howbit",
-      "stars": 0
+      "stars": 1
     },
     {
       "id": "emerald-light",
@@ -448,7 +448,7 @@
       "url": "https://github.com/yundabei/cf-server-monitor-theme-animal-island",
       "branch": "dist",
       "author": "yundabei",
-      "stars": 15
+      "stars": 16
     },
     {
       "id": "jikasei",
@@ -486,7 +486,8 @@
       },
       "url": "https://github.com/akanotanin/cfsm-theme-rakugaki",
       "branch": "build",
-      "author": "akanotanin"
+      "author": "akanotanin",
+      "stars": 0
     },
     {
       "id": "kanso",
@@ -504,7 +505,8 @@
       },
       "url": "https://github.com/akanotanin/cfsm-theme-kanso",
       "branch": "build",
-      "author": "akanotanin"
+      "author": "akanotanin",
+      "stars": 0
     },
     {
       "id": "sonic-magnum",
